@@ -14,7 +14,7 @@ function App() {
     <SafeAreaView style={styles.container}>
       <ScrollView>
         <View style={styles.box}>
-          <Text style={styles.text}>Hello React Native 👋</Text>
+          <Text style={styles.text}>Hello React Native this is my learning process 👋</Text>
           <Flatcard></Flatcard>
        </View>
       </ScrollView>

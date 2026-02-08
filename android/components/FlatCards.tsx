@@ -4,7 +4,7 @@ import { View, Text } from 'react-native';
 function FlatCards() {
   return (
     <View>
-      <Text>FlatCards</Text>
+      <Text>FlatCards is not the way</Text>
     </View>
   );
 }
